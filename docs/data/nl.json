@@ -902,8 +902,141 @@
         }
       ],
       "source": "text"
+    },
+    "2026-11-30": {
+      "meals": [
+        {
+          "label": "중식",
+          "items": [
+            "쌀밥 맑은콩나물국 돈육김치볶음 온두부&양념장 미역줄기볶음 깍두기 그린샐러드"
+          ],
+          "closed": false
+        },
+        {
+          "label": "석식",
+          "items": [
+            "운영없음."
+          ],
+          "closed": false
+        }
+      ],
+      "source": "text"
+    },
+    "2026-12-01": {
+      "meals": [
+        {
+          "label": "중식",
+          "items": [
+            "쌀밥 스팸김치찌개 떡갈비파채무침 어묵콩나물찜 풋고추쌈장무침 배추김치 그린샐러드"
+          ],
+          "closed": false
+        },
+        {
+          "label": "석식",
+          "items": [
+            "운영없음."
+          ],
+          "closed": false
+        }
+      ],
+      "source": "text"
+    },
+    "2026-12-02": {
+      "meals": [
+        {
+          "label": "중식",
+          "items": [
+            "쌀밥 민물새우탕 꽈리닭살간장조림 꼬시래기무침 참나물겉절이 배추김치 그린샐러드"
+          ],
+          "closed": false
+        },
+        {
+          "label": "석식",
+          "items": [
+            "운영없음."
+          ],
+          "closed": false
+        }
+      ],
+      "source": "text"
+    },
+    "2026-12-03": {
+      "meals": [
+        {
+          "label": "중식",
+          "items": [
+            "봄동비빔밥&계란후라이 유부맑은국 고구마맛탕 콩나물무침 간장무말랭이지 깍두기 그린샐러드"
+          ],
+          "closed": false
+        },
+        {
+          "label": "석식",
+          "items": [
+            "운영없음."
+          ],
+          "closed": false
+        }
+      ],
+      "source": "text"
+    },
+    "2026-12-04": {
+      "meals": [
+        {
+          "label": "중식",
+          "items": [
+            "쌀밥 시금치된장국 고추장제육볶음 가지나물 돈나물&초장 배추김치 그린샐러드"
+          ],
+          "closed": false
+        },
+        {
+          "label": "석식",
+          "items": [
+            "운영없음."
+          ],
+          "closed": false
+        }
+      ],
+      "source": "text"
+    },
+    "2026-12-05": {
+      "meals": [
+        {
+          "label": "중식",
+          "items": [
+            "쌀밥 고추장찌개 청양동그랑땡조림 궁중떡볶이 치커리쑥갓겉절이 배추김치 그린샐러드"
+          ],
+          "closed": false
+        },
+        {
+          "label": "석식",
+          "items": [
+            "운영없음."
+          ],
+          "closed": false
+        }
+      ],
+      "source": "text"
+    },
+    "2026-12-06": {
+      "meals": [
+        {
+          "label": "중식",
+          "items": [
+            "쌀밥 사골우거지국 매콤돈육강정 계란찜 오이생채 배추김치 그린샐러드"
+          ],
+          "closed": false
+        },
+        {
+          "label": "석식",
+          "items": [
+            "운영없음."
+          ],
+          "closed": false
+        }
+      ],
+      "source": "text"
     }
   },
   "images": [],
-  "updated": "2026-11-29T18:29:40+09:00"
+  "updated": "2026-11-30T11:43:21+09:00"
 }
