@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:43:24+09:00",
+  "updated": "2026-12-10T18:37:02+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -10,29 +10,6 @@
       "source_url": "https://www.nl.go.kr/NL/contents/N40501020000.do",
       "method": "text",
       "days": {
-        "2026-10-28": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [
-                "쌀밥",
-                "어묵국",
-                "오징어볶음",
-                "메추리알조림",
-                "참나물겉절이",
-                "배추김치",
-                "그린샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [],
-              "closed": true
-            }
-          ],
-          "source": "text"
-        },
         "2026-10-29": {
           "meals": [
             {
@@ -981,7 +958,7 @@
         }
       },
       "images": [],
-      "data_updated": "2026-12-09T22:42:54+09:00",
+      "data_updated": "2026-12-10T18:37:01+09:00",
       "problem": ""
     },
     {
@@ -993,70 +970,6 @@
       "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
       "method": "image",
       "days": {
-        "2026-10-28": {
-          "meals": [
-            {
-              "label": "중식 한식 코너",
-              "items": [
-                "쌀밥/흑미밥",
-                "바지락살미역국",
-                "닭갈비",
-                "모듬버섯볶음",
-                "유부겨자냉채",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 일품 코너",
-              "items": [
-                "유부볶음밥",
-                "한그릇 김치우동",
-                "야채튀김*초간장",
-                "오리엔탈토마토",
-                "깍두기"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 plus",
-              "items": [
-                "파인애플쥬스",
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            },
-            {
-              "label": "간편식",
-              "items": [
-                "새우리코타샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [
-                "쌀밥",
-                "얼큰계란파개장",
-                "삼치구이",
-                "건새우호박볶음",
-                "숙주나물",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식 plus",
-              "items": [
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            }
-          ],
-          "source": "image",
-          "image": "images/pps/202610260001.png",
-          "verified": false
-        },
         "2026-10-29": {
           "meals": [
             {
@@ -3296,8 +3209,8 @@
           "read_at": "2026-11-14T17:15:27+09:00"
         }
       ],
-      "data_updated": "2026-12-09T14:44:48+09:00",
-      "problem": "갱신 실패: HTTPSConnectionPool(host='www.pps.go.kr', port=443): Max retries exceeded with url: /seoul/bbs/list.do?key=01319 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pps.go.kr', port=443) at 0x733e0e14ecf0>, 'Connection to www.pps.go.kr timed out. (connect timeout=30)'))"
+      "data_updated": "2026-12-10T18:37:02+09:00",
+      "problem": ""
     },
     {
       "id": "hyosung",
