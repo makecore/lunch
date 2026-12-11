@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:56:20+09:00",
+  "updated": "2026-12-12T02:19:13+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -10,29 +10,6 @@
       "source_url": "https://www.nl.go.kr/NL/contents/N40501020000.do",
       "method": "text",
       "days": {
-        "2026-10-30": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [
-                "쌀밥",
-                "시금치국",
-                "제육고추장불고기",
-                "베이컨마늘쫑볶음",
-                "오이생채",
-                "배추김치",
-                "그린샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [],
-              "closed": true
-            }
-          ],
-          "source": "text"
-        },
         "2026-10-31": {
           "meals": [
             {
@@ -935,7 +912,7 @@
         }
       },
       "images": [],
-      "data_updated": "2026-12-11T19:54:32+09:00",
+      "data_updated": "2026-12-12T02:11:17+09:00",
       "problem": ""
     },
     {
@@ -947,71 +924,6 @@
       "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
       "method": "image",
       "days": {
-        "2026-10-30": {
-          "meals": [
-            {
-              "label": "중식 한식 코너",
-              "items": [
-                "쌀밥/흑미밥",
-                "황태해장국",
-                "제육김치볶음",
-                "두부구이*양념장",
-                "시금치겉절이",
-                "열무김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 일품 코너",
-              "items": [
-                "쌀밥",
-                "브로컬리스프",
-                "돈까스",
-                "실곤약야채무침",
-                "콘샐러드",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 plus",
-              "items": [
-                "포도쥬스",
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            },
-            {
-              "label": "간편식",
-              "items": [
-                "케이준샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [
-                "쌀밥",
-                "짬뽕국",
-                "짜장라이스",
-                "만두탕수",
-                "오이생채",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식 plus",
-              "items": [
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            }
-          ],
-          "source": "image",
-          "image": "images/pps/202610260001.png",
-          "verified": false
-        },
         "2026-10-31": {
           "meals": [
             {
@@ -3058,6 +2970,353 @@
           "source": "image",
           "image": "images/pps/202612040008.png",
           "verified": false
+        },
+        "2026-12-14": {
+          "meals": [
+            {
+              "label": "중식 한식코너",
+              "items": [
+                "쌀밥/흑미밥",
+                "시금치두부된장국",
+                "닭갈비",
+                "들기름새송이볶음",
+                "고춧잎무말랭이무침",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 일품코너",
+              "items": [
+                "유부볶음밥",
+                "우동국물",
+                "야끼소바",
+                "단호박고로케",
+                "락교무침",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 plus",
+              "items": [
+                "복분자쥬스",
+                "그린샐러드*드레싱"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 간편식",
+              "items": [
+                "닭가슴살샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "쌀밥",
+                "감자계란국",
+                "매콤돈채볶음",
+                "도토리묵상추무침",
+                "들깨열무나물",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식 plus",
+              "items": [
+                "그린샐러드*드레싱"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "image",
+          "image": "images/pps/202612110009.png",
+          "verified": true
+        },
+        "2026-12-15": {
+          "meals": [
+            {
+              "label": "중식 한식코너",
+              "items": [
+                "쌀밥/흑미밥",
+                "김치콩비지찌개",
+                "제육볶음",
+                "양배추쌈&쌈장",
+                "애호박볶음",
+                "총각김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 일품코너",
+              "items": [
+                "한그릇 열무비빔밥",
+                "얼갈이된장국",
+                "계란후라이",
+                "청양마요미트볼",
+                "열대과일샐러드",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 plus",
+              "items": [
+                "사과쥬스",
+                "그린샐러드*드레싱"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 간편식",
+              "items": [
+                "돈까스샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "쌀밥",
+                "매콤소고기버섯국",
+                "고등어구이",
+                "브로콜리두부무침",
+                "우엉채볶음",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식 plus",
+              "items": [
+                "그린샐러드*드레싱"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "image",
+          "image": "images/pps/202612110009.png",
+          "verified": true
+        },
+        "2026-12-16": {
+          "meals": [
+            {
+              "label": "중식 한식코너",
+              "items": [
+                "쌀밥/흑미밥",
+                "(뚝)닭개장&당면사리",
+                "너비아니&파채",
+                "햄감자채볶음",
+                "풋고추쌈장무침",
+                "석박지"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 일품코너",
+              "items": [
+                "추가밥",
+                "한그릇 들깨옹심이메밀국수",
+                "왕만두찜*초간장",
+                "두부강정",
+                "열무김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 plus",
+              "items": [
+                "파인애플쥬스",
+                "그린샐러드*드레싱"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 간편식",
+              "items": [
+                "새우리코타샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "쌀밥",
+                "근대된장국",
+                "대파돈불고기",
+                "볼어묵조림",
+                "코다리회야채무침",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식 plus",
+              "items": [
+                "그린샐러드*드레싱"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "image",
+          "image": "images/pps/202612110009.png",
+          "verified": true
+        },
+        "2026-12-17": {
+          "meals": [
+            {
+              "label": "중식 한식코너",
+              "items": [
+                "쌀밥/흑미밥",
+                "순두부찌개",
+                "분모자간장찜닭",
+                "참깨브로컬리무침",
+                "시금치초장무침",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 일품코너",
+              "items": [
+                "닭갈비볶음밥",
+                "팽이장국",
+                "생선까스*타르S",
+                "콘치즈오븐구이",
+                "간장고추지",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 plus",
+              "items": [
+                "매실쥬스",
+                "그린샐러드*드레싱"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 간편식",
+              "items": [
+                "훈제오리샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "쌀밥",
+                "짬뽕국",
+                "짜장라이스",
+                "모듬탕수",
+                "유부겨자냉채",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식 plus",
+              "items": [
+                "그린샐러드*드레싱"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "image",
+          "image": "images/pps/202612110009.png",
+          "verified": false
+        },
+        "2026-12-18": {
+          "meals": [
+            {
+              "label": "중식 한식코너",
+              "items": [
+                "쌀밥/흑미밥",
+                "청양콩나물국",
+                "간장돈불고기",
+                "매콤두부조림",
+                "오이달래무침",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 일품코너",
+              "items": [
+                "후리가케밥",
+                "한그릇 꼬치어묵우동",
+                "새우튀김",
+                "오이크래미샐러드",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 plus",
+              "items": [
+                "포도쥬스",
+                "그린샐러드*드레싱"
+              ],
+              "closed": false
+            },
+            {
+              "label": "중식 간편식",
+              "items": [
+                "케이준샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "쌀밥",
+                "유채된장국",
+                "들깨닭살볶음",
+                "느타리버섯볶음",
+                "매콤콩나물무침",
+                "배추김치"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식 plus",
+              "items": [
+                "그린샐러드*드레싱"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "image",
+          "image": "images/pps/202612110009.png",
+          "verified": true
+        },
+        "2026-12-19": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [],
+              "closed": true
+            }
+          ],
+          "source": "image",
+          "image": "images/pps/202612110009.png",
+          "verified": false
+        },
+        "2026-12-20": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [],
+              "closed": true
+            }
+          ],
+          "source": "image",
+          "image": "images/pps/202612110009.png",
+          "verified": false
         }
       },
       "images": [
@@ -3068,7 +3327,15 @@
           "week_start": "2026-12-14",
           "week_end": "2026-12-18",
           "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
-          "pending": true
+          "verified": false,
+          "disputed": [
+            "2026-12-17 중식한식코너",
+            "2026-12-19 중식",
+            "2026-12-20 중식"
+          ],
+          "notes": "★식단은 식재료 수급상황에 따라 변경될 수 있으니 양해 부탁드립니다^^\n★더 자세한 원산지표시는 게시용 일일메뉴표를 참고해주세요.\n★ \"우유, 밀, 메밀, 땅콩, 호두, 잣, 대두, 돼지고기, 소고기, 복숭아, 토마토, 난류(가금류), 고등어, 게, 새우, 조개류 (굴,전복,홍합 포함), 아황산류\"는 알레르기 유발 우려가 있으니, 알레르기 체질이신 분은 주의하시기 바랍니다.\n감사합니다♡",
+          "model": "gemini-flash-latest",
+          "read_at": "2026-12-12T02:19:13+09:00"
         },
         {
           "path": "images/pps/202612040008.png",
@@ -3117,8 +3384,8 @@
           "read_at": "2026-11-21T11:19:01+09:00"
         }
       ],
-      "data_updated": "2026-12-11T19:56:20+09:00",
-      "problem": "식단표 판독에 실패해 원본 이미지만 표시합니다. 다음 자동 실행 때 다시 시도합니다. (Gemini 호출 실패 (gemini-flash-latest) — 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)"
+      "data_updated": "2026-12-12T02:19:13+09:00",
+      "problem": ""
     },
     {
       "id": "hyosung",

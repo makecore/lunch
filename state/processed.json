@@ -33,5 +33,10 @@
     "sha256": "ec6b2a15a042d098ac6cd072f5cecc382d652f432ea9015f1e561407ddb06c0b",
     "read_at": "2026-12-05T11:56:20+09:00",
     "verified": false
+  },
+  "pps:202612110009:1": {
+    "sha256": "a32418142b377408821b7d1cab827995cdf7f2c6aaa03414287676371bcf9b06",
+    "read_at": "2026-12-12T02:19:13+09:00",
+    "verified": false
   }
 }
