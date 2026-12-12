@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:06:02+09:00",
+  "updated": "2026-12-13T01:06:37+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -10,29 +10,6 @@
       "source_url": "https://www.nl.go.kr/NL/contents/N40501020000.do",
       "method": "text",
       "days": {
-        "2026-10-31": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [
-                "쌀밥",
-                "소고기사골떡국",
-                "동그랑땡'데리S",
-                "연근조림",
-                "쑥갓겉절이",
-                "배추김치",
-                "그린샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [],
-              "closed": true
-            }
-          ],
-          "source": "text"
-        },
         "2026-11-01": {
           "meals": [
             {
@@ -912,7 +889,7 @@
         }
       },
       "images": [],
-      "data_updated": "2026-12-12T20:06:00+09:00",
+      "data_updated": "2026-12-13T01:06:35+09:00",
       "problem": ""
     },
     {
@@ -924,23 +901,6 @@
       "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
       "method": "image",
       "days": {
-        "2026-10-31": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [],
-              "closed": true
-            },
-            {
-              "label": "석식",
-              "items": [],
-              "closed": true
-            }
-          ],
-          "source": "image",
-          "image": "images/pps/202610260001.png",
-          "verified": true
-        },
         "2026-11-01": {
           "meals": [
             {
@@ -3384,7 +3344,7 @@
           "read_at": "2026-11-21T11:19:01+09:00"
         }
       ],
-      "data_updated": "2026-12-12T20:06:02+09:00",
+      "data_updated": "2026-12-13T01:06:37+09:00",
       "problem": ""
     },
     {

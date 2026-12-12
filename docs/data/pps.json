@@ -1,23 +1,6 @@
 {
   "id": "pps",
   "days": {
-    "2026-10-31": {
-      "meals": [
-        {
-          "label": "중식",
-          "items": [],
-          "closed": true
-        },
-        {
-          "label": "석식",
-          "items": [],
-          "closed": true
-        }
-      ],
-      "source": "image",
-      "image": "images/pps/202610260001.png",
-      "verified": true
-    },
     "2026-11-01": {
       "meals": [
         {
@@ -2508,5 +2491,5 @@
       "read_at": "2026-11-02T10:07:07+09:00"
     }
   ],
-  "updated": "2026-12-12T20:06:02+09:00"
+  "updated": "2026-12-13T01:06:37+09:00"
 }
