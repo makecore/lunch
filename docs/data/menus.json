@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:26:55+09:00",
+  "updated": "2026-12-19T09:29:56+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -10,29 +10,6 @@
       "source_url": "https://www.nl.go.kr/NL/contents/N40501020000.do",
       "method": "text",
       "days": {
-        "2026-11-06": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [
-                "쌀밥",
-                "근대된장국",
-                "돈육두반장볶음",
-                "춘권튀김(초간장)",
-                "청경채겉절이",
-                "배추김치",
-                "그린샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [],
-              "closed": true
-            }
-          ],
-          "source": "text"
-        },
         "2026-11-07": {
           "meals": [
             {
@@ -907,7 +884,7 @@
         }
       },
       "images": [],
-      "data_updated": "2026-12-18T16:17:12+09:00",
+      "data_updated": "2026-12-19T09:29:26+09:00",
       "problem": ""
     },
     {
@@ -3413,7 +3390,7 @@
         }
       ],
       "data_updated": "2026-12-18T16:26:55+09:00",
-      "problem": ""
+      "problem": "갱신 실패: HTTPSConnectionPool(host='www.pps.go.kr', port=443): Max retries exceeded with url: /seoul/bbs/list.do?key=01319 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pps.go.kr', port=443) at 0x7f532ed537a0>, 'Connection to www.pps.go.kr timed out. (connect timeout=30)'))"
     },
     {
       "id": "hyosung",
