@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:52:45+09:00",
+  "updated": "2026-12-20T16:08:05+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -861,7 +861,7 @@
         }
       },
       "images": [],
-      "data_updated": "2026-12-20T08:52:15+09:00",
+      "data_updated": "2026-12-20T16:08:03+09:00",
       "problem": ""
     },
     {
@@ -3302,8 +3302,8 @@
           "read_at": "2026-11-28T12:24:27+09:00"
         }
       ],
-      "data_updated": "2026-12-19T16:00:37+09:00",
-      "problem": "갱신 실패: HTTPSConnectionPool(host='www.pps.go.kr', port=443): Max retries exceeded with url: /seoul/bbs/list.do?key=01319 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pps.go.kr', port=443) at 0x7f60ac74f560>, 'Connection to www.pps.go.kr timed out. (connect timeout=30)'))"
+      "data_updated": "2026-12-20T16:08:05+09:00",
+      "problem": ""
     },
     {
       "id": "hyosung",
