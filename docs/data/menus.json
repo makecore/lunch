@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:08:05+09:00",
+  "updated": "2026-12-21T09:23:46+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -10,29 +10,6 @@
       "source_url": "https://www.nl.go.kr/NL/contents/N40501020000.do",
       "method": "text",
       "days": {
-        "2026-11-08": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [
-                "쌀밥",
-                "(뚝)부대찌개",
-                "오징어떡조림",
-                "열무겉절이",
-                "모듬콩조림",
-                "깍두기",
-                "그린샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [],
-              "closed": true
-            }
-          ],
-          "source": "text"
-        },
         "2026-11-09": {
           "meals": [
             {
@@ -858,10 +835,143 @@
             }
           ],
           "source": "text"
+        },
+        "2026-12-21": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "쌀밥 재첩국 고추장제육볶음 시래기된장지짐 무생채 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2026-12-22": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "쌀밥 동지팥죽 들깨발닭갈비 꽈리어묵볶음 곰피&브로컬리초회 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2026-12-23": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "계란볶음밥 얼큰콩나물국 짜장소스 꿔바로우 참나물겉절이 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2026-12-24": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "쌀밥 옥수수크림스프 등심돈까스&소스 토마토스파게티 피클&할라피뇨 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2026-12-25": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "쌀밥 홍합탕 돈채피망볶음 춘권튀김&초간장 치커리토마토무침 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음."
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2026-12-26": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "쌀밥 뚝)육개장 순대야채볶음 우엉채버섯조림 봄동겉절이 깍두기 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2026-12-27": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "시래기무밥&양념장 근대된장국 두부조림 팝콘치킨강정 콩나물무침 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음"
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
         }
       },
       "images": [],
-      "data_updated": "2026-12-20T16:08:03+09:00",
+      "data_updated": "2026-12-21T09:23:44+09:00",
       "problem": ""
     },
     {
@@ -3302,7 +3412,7 @@
           "read_at": "2026-11-28T12:24:27+09:00"
         }
       ],
-      "data_updated": "2026-12-20T16:08:05+09:00",
+      "data_updated": "2026-12-21T09:23:46+09:00",
       "problem": ""
     },
     {
