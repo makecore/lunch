@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:56:41+09:00",
+  "updated": "2026-12-22T11:40:41+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -10,29 +10,6 @@
       "source_url": "https://www.nl.go.kr/NL/contents/N40501020000.do",
       "method": "text",
       "days": {
-        "2026-11-09": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [
-                "쌀밥",
-                "짬뽕수제비",
-                "레몬크림탕수육",
-                "양장피무침",
-                "짜사이절임",
-                "배추김치",
-                "그린샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [],
-              "closed": true
-            }
-          ],
-          "source": "text"
-        },
         "2026-11-10": {
           "meals": [
             {
@@ -971,7 +948,7 @@
         }
       },
       "images": [],
-      "data_updated": "2026-12-21T16:56:39+09:00",
+      "data_updated": "2026-12-22T11:40:39+09:00",
       "problem": ""
     },
     {
@@ -983,71 +960,6 @@
       "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
       "method": "image",
       "days": {
-        "2026-11-09": {
-          "meals": [
-            {
-              "label": "중식 한식 코너",
-              "items": [
-                "쌀밥/흑미밥",
-                "시금치된장국",
-                "간장돈불고기",
-                "명태회야채무침",
-                "햄미역줄기볶음",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 일품 코너",
-              "items": [
-                "베이컨김치볶음밥",
-                "유부장국",
-                "떡갈비조림",
-                "천사채샐러드",
-                "매콤오이지무침",
-                "깍두기"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 plus",
-              "items": [
-                "석류쥬스",
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 간편식",
-              "items": [
-                "닭가슴살샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [
-                "쌀밥",
-                "어묵국",
-                "하이라이스",
-                "해물야채까스",
-                "오이무침",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식 plus",
-              "items": [
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            }
-          ],
-          "source": "image",
-          "image": "images/pps/202611060008.png",
-          "verified": false
-        },
         "2026-11-10": {
           "meals": [
             {
@@ -3412,7 +3324,7 @@
           "read_at": "2026-11-28T12:24:27+09:00"
         }
       ],
-      "data_updated": "2026-12-21T16:56:41+09:00",
+      "data_updated": "2026-12-22T11:40:41+09:00",
       "problem": ""
     },
     {
