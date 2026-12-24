@@ -2158,6 +2158,15 @@
   },
   "images": [
     {
+      "path": "images/pps/202612240015.png",
+      "title": "식단표(12.28. ~ 12.31.)",
+      "posted": "2026-12-24",
+      "week_start": "2026-12-28",
+      "week_end": "2026-12-31",
+      "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
+      "pending": true
+    },
+    {
       "path": "images/pps/202612180014.png",
       "title": "식단표(12.21. ~ 12.24.)",
       "posted": "2026-12-18",
@@ -2283,5 +2292,5 @@
       "read_at": "2026-11-07T16:59:33+09:00"
     }
   ],
-  "updated": "2026-12-24T10:28:40+09:00"
+  "updated": "2026-12-24T17:01:07+09:00"
 }

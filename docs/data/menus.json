@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:28:40+09:00",
+  "updated": "2026-12-24T17:01:07+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -902,7 +902,7 @@
         }
       },
       "images": [],
-      "data_updated": "2026-12-24T10:28:38+09:00",
+      "data_updated": "2026-12-24T16:55:07+09:00",
       "problem": ""
     },
     {
@@ -3071,6 +3071,15 @@
       },
       "images": [
         {
+          "path": "images/pps/202612240015.png",
+          "title": "식단표(12.28. ~ 12.31.)",
+          "posted": "2026-12-24",
+          "week_start": "2026-12-28",
+          "week_end": "2026-12-31",
+          "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
+          "pending": true
+        },
+        {
           "path": "images/pps/202612180014.png",
           "title": "식단표(12.21. ~ 12.24.)",
           "posted": "2026-12-18",
@@ -3132,25 +3141,10 @@
           "notes": "★식단은 식재료 수급상황에 따라 변경될 수 있으니 양해 부탁드립니다^^\n★더 자세한 원산지표시는 게시용 일일메뉴표를 참고해주세요.\n★ \"우유, 밀, 메밀, 땅콩, 호두, 잣, 대두, 돼지고기, 소고기, 복숭아, 토마토, 난류(가금류), 고등어, 게, 새우, 조개류 (굴,전복,홍합 포함), 아황산류\"는 알레르기 유발 우려가 있으니, 알레르기 체질이신 분은 주의하시기 바랍니다.\n감사합니다♡",
           "model": "gemini-flash-latest",
           "read_at": "2026-12-05T11:56:20+09:00"
-        },
-        {
-          "path": "images/pps/202611270018.png",
-          "title": "식단표(11.30. ~ 12.4.)",
-          "posted": "2026-11-27",
-          "week_start": "2026-11-30",
-          "week_end": "2026-12-04",
-          "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
-          "verified": false,
-          "disputed": [
-            "2026-12-01 중식일품코너"
-          ],
-          "notes": "★식단은 식재료 수급상황에 따라 변경될 수 있으니 양해 부탁드립니다^^\n★더 자세한 원산지표시는 게시용 일일메뉴표를 참고해주세요.\n★ \" 우유, 밀, 메밀, 땅콩, 호두, 잣, 대두, 돼지고기, 소고기, 복숭아, 토마토, 난류(가금류), 고등어, 게, 새우, 조개류 (굴,전복,홍합 포함, 아황산류\" 는 알레르기 유발 우려가 있으니, 알레르기 체질이신 분은 주의하시기 바랍니다.\n감사합니다♡",
-          "model": "gemini-flash-latest",
-          "read_at": "2026-11-28T12:24:27+09:00"
         }
       ],
-      "data_updated": "2026-12-24T10:28:40+09:00",
-      "problem": ""
+      "data_updated": "2026-12-24T17:01:07+09:00",
+      "problem": "식단표 판독에 실패해 원본 이미지만 표시합니다. 다음 자동 실행 때 다시 시도합니다. (Gemini 호출 실패 (gemini-flash-latest) — 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)"
     },
     {
       "id": "hyosung",
