@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:54:46+09:00",
+  "updated": "2026-12-24T10:28:40+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -10,29 +10,6 @@
       "source_url": "https://www.nl.go.kr/NL/contents/N40501020000.do",
       "method": "text",
       "days": {
-        "2026-11-11": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [
-                "쌀밥",
-                "콩나물김치국",
-                "돈육춘장볶음",
-                "비빔만두",
-                "무들깨나물",
-                "배추김치",
-                "그린샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [],
-              "closed": true
-            }
-          ],
-          "source": "text"
-        },
         "2026-11-12": {
           "meals": [
             {
@@ -925,7 +902,7 @@
         }
       },
       "images": [],
-      "data_updated": "2026-12-23T16:54:16+09:00",
+      "data_updated": "2026-12-24T10:28:38+09:00",
       "problem": ""
     },
     {
@@ -937,71 +914,6 @@
       "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
       "method": "image",
       "days": {
-        "2026-11-11": {
-          "meals": [
-            {
-              "label": "중식 한식 코너",
-              "items": [
-                "쌀밥/흑미밥",
-                "(뚝)얼큰순대국",
-                "두부구이&양념장",
-                "우엉곤약조림",
-                "풋고추쌈장무침",
-                "석박지"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 일품 코너",
-              "items": [
-                "후리가케밥",
-                "두부김칫국",
-                "베이컨크림스파게티",
-                "한입피자카츠&소스",
-                "피클",
-                "총각김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 plus",
-              "items": [
-                "오렌지쥬스",
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 간편식",
-              "items": [
-                "새우리코타샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [
-                "쌀밥",
-                "순두부찌개",
-                "돈육간장불고기",
-                "감자채피망볶음",
-                "쌈다시마&초장",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식 plus",
-              "items": [
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            }
-          ],
-          "source": "image",
-          "image": "images/pps/202611060008.png",
-          "verified": false
-        },
         "2026-11-12": {
           "meals": [
             {
@@ -3237,8 +3149,8 @@
           "read_at": "2026-11-28T12:24:27+09:00"
         }
       ],
-      "data_updated": "2026-12-23T10:24:15+09:00",
-      "problem": "갱신 실패: HTTPSConnectionPool(host='www.pps.go.kr', port=443): Max retries exceeded with url: /seoul/bbs/list.do?key=01319 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pps.go.kr', port=443) at 0x7fa51f953650>, 'Connection to www.pps.go.kr timed out. (connect timeout=30)'))"
+      "data_updated": "2026-12-24T10:28:40+09:00",
+      "problem": ""
     },
     {
       "id": "hyosung",
