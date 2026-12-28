@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:49:36+09:00",
+  "updated": "2026-12-28T10:05:02+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -10,29 +10,6 @@
       "source_url": "https://www.nl.go.kr/NL/contents/N40501020000.do",
       "method": "text",
       "days": {
-        "2026-11-15": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [
-                "쌀밥",
-                "된장찌개",
-                "고등어구이",
-                "비엔나조림",
-                "풋고추쌈장무침",
-                "배추김치",
-                "그린샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [],
-              "closed": true
-            }
-          ],
-          "source": "text"
-        },
         "2026-11-16": {
           "meals": [
             {
@@ -830,10 +807,143 @@
             }
           ],
           "source": "text"
+        },
+        "2026-12-28": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "잔치국수한그릇 추가밥 오징어어묵볶음 고로케&케찹 얼갈이겉절이 깍두기 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음."
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2026-12-29": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "쌀밥 햄김치찌개 제육볶음 천사채샐러드 돈나물유자청무침 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음."
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2026-12-30": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "쌀밥 팽이버섯계란국 마파두부소스 인절미탕수육 청경채겉절이 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음."
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2026-12-31": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "쌀밥 청양무채국 닭살카레조림 브로컬리햄볶음 콩나물무침 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음."
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2027-01-01": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "운영없음."
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음."
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2027-01-02": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "쌀밥 사골떡국 돈채숙주볶음 건새우무조림 참나물겉절이 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음."
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
+        },
+        "2027-01-03": {
+          "meals": [
+            {
+              "label": "중식",
+              "items": [
+                "쌀밥 유채된장국 ㅗ고기하이라이스 함박야채볶음 단무지무침 배추김치 그린샐러드"
+              ],
+              "closed": false
+            },
+            {
+              "label": "석식",
+              "items": [
+                "운영없음."
+              ],
+              "closed": false
+            }
+          ],
+          "source": "text"
         }
       },
       "images": [],
-      "data_updated": "2026-12-27T16:49:34+09:00",
+      "data_updated": "2026-12-28T10:05:00+09:00",
       "problem": ""
     },
     {
@@ -845,18 +955,6 @@
       "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
       "method": "image",
       "days": {
-        "2026-11-15": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [],
-              "closed": true
-            }
-          ],
-          "source": "image",
-          "image": "images/pps/202611060008.png",
-          "verified": false
-        },
         "2026-11-16": {
           "meals": [
             {
@@ -3245,7 +3343,7 @@
           "read_at": "2026-12-05T11:56:20+09:00"
         }
       ],
-      "data_updated": "2026-12-27T16:49:36+09:00",
+      "data_updated": "2026-12-28T10:05:02+09:00",
       "problem": ""
     },
     {
