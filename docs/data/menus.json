@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:53:33+09:00",
+  "updated": "2026-12-29T12:42:06+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -10,25 +10,6 @@
       "source_url": "https://www.nl.go.kr/NL/contents/N40501020000.do",
       "method": "text",
       "days": {
-        "2026-11-16": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [
-                "쌀밥 콩비지찌개 간장불고기 비빔당면 버섯볶음 깍두기 그린샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [
-                "운영없음."
-              ],
-              "closed": false
-            }
-          ],
-          "source": "text"
-        },
         "2026-11-17": {
           "meals": [
             {
@@ -943,7 +924,7 @@
         }
       },
       "images": [],
-      "data_updated": "2026-12-28T17:53:03+09:00",
+      "data_updated": "2026-12-29T12:42:04+09:00",
       "problem": ""
     },
     {
@@ -955,71 +936,6 @@
       "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
       "method": "image",
       "days": {
-        "2026-11-16": {
-          "meals": [
-            {
-              "label": "중식 한식코너",
-              "items": [
-                "쌀밥/흑미밥",
-                "바지락살미역국",
-                "닭갈비",
-                "들기름막국수",
-                "고춧잎무말랭이",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 일품코너",
-              "items": [
-                "햄볶음밥",
-                "얼큰어묵국",
-                "생선까스*타르",
-                "샐러드파스타",
-                "비트모듬피클",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 plus",
-              "items": [
-                "오미자쥬스",
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 간편식",
-              "items": [
-                "닭가슴살샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [
-                "쌀밥",
-                "건새우시금치국",
-                "매콤돈채볶음",
-                "메추리알조림",
-                "열무겉절이",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식 plus",
-              "items": [
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            }
-          ],
-          "source": "image",
-          "image": "images/pps/202611130008.png",
-          "verified": true
-        },
         "2026-11-17": {
           "meals": [
             {
@@ -3343,8 +3259,8 @@
           "read_at": "2026-12-05T11:56:20+09:00"
         }
       ],
-      "data_updated": "2026-12-28T10:05:02+09:00",
-      "problem": "갱신 실패: HTTPSConnectionPool(host='www.pps.go.kr', port=443): Max retries exceeded with url: /seoul/bbs/list.do?key=01319 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pps.go.kr', port=443) at 0x7fd47db57410>, 'Connection to www.pps.go.kr timed out. (connect timeout=30)'))"
+      "data_updated": "2026-12-29T12:42:06+09:00",
+      "problem": ""
     },
     {
       "id": "hyosung",
