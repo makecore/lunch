@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:43:06+09:00",
+  "updated": "2026-12-31T10:42:52+09:00",
   "restaurants": [
     {
       "id": "nl",
@@ -10,25 +10,6 @@
       "source_url": "https://www.nl.go.kr/NL/contents/N40501020000.do",
       "method": "text",
       "days": {
-        "2026-11-18": {
-          "meals": [
-            {
-              "label": "중식",
-              "items": [
-                "나물볶음밥&고추장 시래기된장국 돈육굴소스강정 계란찜 무짠지채무침 배추김치 그린샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [
-                "운영없음."
-              ],
-              "closed": false
-            }
-          ],
-          "source": "text"
-        },
         "2026-11-19": {
           "meals": [
             {
@@ -905,7 +886,7 @@
         }
       },
       "images": [],
-      "data_updated": "2026-12-30T17:42:36+09:00",
+      "data_updated": "2026-12-31T10:42:51+09:00",
       "problem": ""
     },
     {
@@ -917,70 +898,6 @@
       "source_url": "https://www.pps.go.kr/seoul/bbs/list.do?key=01319",
       "method": "image",
       "days": {
-        "2026-11-18": {
-          "meals": [
-            {
-              "label": "중식 한식코너",
-              "items": [
-                "쌀밥/흑미밥",
-                "버섯육개장",
-                "떡갈비조림",
-                "들깨애호박볶음",
-                "참나물사과겉절이",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 일품코너",
-              "items": [
-                "가츠동",
-                "미역장국",
-                "매콤볶음우동",
-                "아이스망고치즈",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 plus",
-              "items": [
-                "오렌지쥬스",
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            },
-            {
-              "label": "중식 간편식",
-              "items": [
-                "새우리코타샐러드"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식",
-              "items": [
-                "쌀밥",
-                "순두부백탕",
-                "고추장돈불고기",
-                "실곤약야채무침",
-                "얼갈이된장나물",
-                "배추김치"
-              ],
-              "closed": false
-            },
-            {
-              "label": "석식 plus",
-              "items": [
-                "그린샐러드*드레싱"
-              ],
-              "closed": false
-            }
-          ],
-          "source": "image",
-          "image": "images/pps/202611130008.png",
-          "verified": true
-        },
         "2026-11-19": {
           "meals": [
             {
@@ -3175,8 +3092,8 @@
           "read_at": "2026-12-05T11:56:20+09:00"
         }
       ],
-      "data_updated": "2026-12-30T10:52:38+09:00",
-      "problem": "갱신 실패: HTTPSConnectionPool(host='www.pps.go.kr', port=443): Max retries exceeded with url: /seoul/bbs/list.do?key=01319 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pps.go.kr', port=443) at 0x7f973d8535f0>, 'Connection to www.pps.go.kr timed out. (connect timeout=30)'))"
+      "data_updated": "2026-12-31T10:42:52+09:00",
+      "problem": ""
     },
     {
       "id": "hyosung",
